@@ -1,0 +1,206 @@
+/* ================= GENERAL RESET & BASE ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3e2723;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: #4e342e;
+  color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+
+
+.nav-links a {
+  color: #f5e6d3;
+  text-decoration: none;
+  align-items: center;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #ffb74d;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background-color: #6d4c41;
+  color: #ffffff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-small {
+  font-size: 1.1rem;
+  color: #ffe0b2;
+  letter-spacing: 1px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #f5e6d3;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ff9800;
+  color: #3e2723;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #ffa726;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section-light {
+  background-color: #f5ebe0;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #4e342e;
+}
+
+/* ================= ABOUT ================= */
+.about-text {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+}
+
+/* ================= MENU CARDS ================= */
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 260px;
+  background-color: #ffffff;
+  border: 1px solid #e0d3c5;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #5d4037;
+  margin-bottom: 15px;
+}
+
+.price {
+  display: inline-block;
+  background-color: #ffe0b2;
+  color: #e65100;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* Comment requirement: display: none */
+.sold-out {
+  display: none;
+}
+
+/* ================= OFFER BANNER ================= */
+.offer {
+  background-color: #ff9800;
+  color: #3e2723;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 1.1rem;
+}
+
+/* ================= REVIEWS ================= */
+/* Comment requirement: fixed height + overflow: scroll */
+.reviews-box {
+  max-width: 650px;
+  height: 220px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  border: 2px solid #d7ccc8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  overflow: scroll;
+  text-align: left;
+}
+
+
+/* ================= CONTACT ================= */
+.info-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 250px;
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #e0d3c5;
+}
+
+.info-title {
+  margin-bottom: 10px;
+  color: #4e342e;
+}
+
+.closed {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+/* Comment requirement: visibility: hidden */
+.secret {
+  visibility: hidden;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #3e2723;
+  color: #d7ccc8;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
